@@ -1,88 +1,65 @@
-🚀 Intelligent Data Analysis System
+# 📊 PlotPilot – AI-Powered Data Analytics
 
-An AI-powered data analysis platform built with Streamlit that transforms natural language queries into interactive visualizations, automated dashboards, and actionable business insights in real time.
-The system enables users to upload datasets, ask questions in plain English, and instantly receive charts, summaries, and intelligent analytics without writing complex SQL or Python code.
+**Ask questions. Explore data. Discover insights.**
 
-🌟 Features
-📊 Natural Language Data Interaction
-Ask questions like:
-“Show monthly sales trends” or “Compare profit by region”
+PlotPilot is an AI-powered analytics platform that transforms natural-language questions into SQL queries, interactive visualizations, and actionable insights using Google Gemini and Retrieval-Augmented Generation (RAG).
 
-🤖 AI-Powered Insights Generation
-Automatically detects patterns, trends, and key metrics from datasets.
+## ✨ Features
 
-📈 Automated Chart Generation
-Generates dynamic visualizations such as:
-Bar Charts
-Line Charts
-Pie Charts
-Scatter Plots
+- Upload and analyze CSV and Excel datasets.
+- Ask questions in plain English.
+- RAG-based knowledge retrieval using Gemini embeddings.
+- Automatic SQL generation using Gemini AI.
+- Execute queries with DuckDB.
+- Generate interactive charts using Plotly.
+- Get AI-powered business insights.
+- Export analysis results as CSV.
 
-📋 Interactive Dashboard Creation
-Real-time dashboards with filters and responsive visual components.
+## 🛠️ Tech Stack
 
-⚡ Instant Data Processing
-Upload CSV/Excel datasets and receive immediate analytics.
+Python · Streamlit · Google Gemini · RAG · DuckDB · Pandas · NumPy · Plotly
 
-🎯 User-Friendly Interface
-Built using Streamlit for a clean, fast, and interactive UI.
+## ⚙️ Getting Started
 
-🛠️ Tech Stack
-Technology	Purpose
-Python	Backend Logic
-Streamlit	Frontend Web App
-Pandas	Data Processing
-Matplotlib / Plotly	Data Visualization
-OpenAI / NLP APIs	Natural Language Query Processing
-NumPy	Numerical Computation
+**1. Install dependencies**
 
-⚙️ Installation
-1️⃣ Clone the Repository
-git clone https://github.com/your-username/intelligent-data-analysis.git
-cd intelligent-data-analysis
-2️⃣ Install Dependencies
+```bash
 pip install -r requirements.txt
-3️⃣ Run the Streamlit App
+```
+
+**2. Configure your `.env` file**
+
+```env
+GEMINI_API_KEY=your_api_key
+GEMINI_MODEL=gemini-2.5-flash
+GEMINI_EMBEDDING_MODEL=gemini-embedding-001
+GEMINI_EMBEDDING_DIMENSIONS=768
+```
+
+Get your API key from [Google AI Studio](https://aistudio.google.com/apikey).
+
+**3. Run the application**
+
+```bash
 streamlit run app.py
+```
 
-📊 Example Workflow
-Upload a CSV/Excel dataset
-Ask a natural language query
-AI processes the request
-Relevant charts and insights are generated automatically
+## 🧠 How It Works
 
-Example Query:
+1. Upload a dataset.
+2. Build the RAG knowledge base.
+3. Ask questions in natural language.
+4. Gemini retrieves relevant context and generates SQL.
+5. DuckDB executes the query.
+6. PlotPilot displays visualizations and AI-generated insights.
 
-Show sales growth for the last 6 months
+## 🔮 Future Scope
 
-Generated Output:
-Trend visualization
-Growth percentage
-Summary insights
+- Persistent vector database.
+- Multi-dataset analytics.
+- Advanced conversational analytics.
+- Automated dashboards.
 
-💡 Use Cases
-Business Intelligence Dashboards
-Sales & Marketing Analytics
-Financial Data Analysis
-Research & Academic Projects
-AI-Assisted Reporting Systems
+---
 
-🔥 Key Highlights
-✔ Converts plain English into data insights
-✔ Automated visual analytics engine
-✔ AI workflow-based dashboard generation
-✔ Fast and scalable Streamlit deployment
-✔ Beginner-friendly and interactive UI
-
-
-🚀 Future Enhancements
-Voice-based data queries
-Real-time database connectivity
-Predictive analytics using Machine Learning
-Export dashboards as PDF/Excel
-Multi-user authentication system
-
-
-
-Contributions, suggestions, and improvements are welcome.
-Feel free to fork the repository and submit a pull request.
+**PlotPilot | Turning Data into Decisions with AI.**
